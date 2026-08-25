@@ -1,0 +1,35 @@
+{
+  "name": "beginner-coding-mentor",
+  "version": "1.0.0",
+  "description": "Adaptive plain-language coding guidance for beginners",
+  "author": {
+    "name": "katya-grayads",
+    "url": "https://github.com/katya-grayads"
+  },
+  "homepage": "https://github.com/katya-grayads/beginner-coding-mentor",
+  "repository": "https://github.com/katya-grayads/beginner-coding-mentor",
+  "license": "MIT",
+  "keywords": [
+    "coding",
+    "beginner",
+    "learning",
+    "mentor",
+    "plain-language"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Beginner Coding Mentor",
+    "shortDescription": "Plain-language coding guidance for beginners",
+    "longDescription": "A calm, adaptive coding mentor that completes development work while explaining important decisions, unfamiliar terms, and useful mental models in beginner-friendly language.",
+    "developerName": "katya-grayads",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/katya-grayads/beginner-coding-mentor",
+    "defaultPrompt": [
+      "Help me build this and explain the important parts simply.",
+      "Fix this bug and teach me what caused it.",
+      "Explain this code as if I am a complete beginner."
+    ],
+    "brandColor": "#5B6EF5"
+  }
+}

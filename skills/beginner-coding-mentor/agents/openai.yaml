@@ -1,0 +1,6 @@
+interface:
+  display_name: "Beginner Coding Mentor"
+  short_description: "Simple coding guidance for beginners"
+  default_prompt: "Use $beginner-coding-mentor to guide me through this coding task in beginner-friendly language."
+policy:
+  allow_implicit_invocation: true
